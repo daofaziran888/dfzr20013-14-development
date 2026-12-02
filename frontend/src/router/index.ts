@@ -2,11 +2,13 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 import Overview from '@/views/Overview.vue'
 import WorkbenchView from '@/views/WorkbenchView.vue'
+import GateDeskView from '@/views/GateDeskView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: '/', name: 'overview', component: Overview },
+    { path: '/gate-desk', name: 'gate-desk', component: GateDeskView },
     { path: '/:moduleKey', name: 'module', component: WorkbenchView, props: true },
   ],
 })
